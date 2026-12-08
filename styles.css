@@ -538,10 +538,51 @@ footer {
     display: none;
     width: 100%;
     order: 3;
-    padding-top: 8px;
+    padding-top: 10px;
     border-top: 1px solid var(--border);
+    gap: 6px;
   }
   .nav-links.open {
     display: flex;
+  }
+  .nav-links a {
+    padding: 8px 12px;
+  }
+}
+
+@media (max-width: 520px) {
+  .container {
+    padding: 0 16px;
+  }
+  .page-section {
+    padding: 28px 0 24px;
+  }
+  .brand {
+    font-size: 0.92rem;
+    gap: 8px;
+  }
+  .theme-btn, .menu-btn {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+  .case-card, .card, .profile-card {
+    padding: 16px;
+  }
+  .kv-item {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .kv-val {
+    text-align: left;
+  }
+  .pager {
+    flex-wrap: wrap;
+  }
+  .pager .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
   }
 }
