@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кейс 2 — Гибридный RAG-поиск в PostgreSQL 18 — Загуляев Александр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span>Загуляев Александр</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">О себе</a>
+        <a href="resume.html">Резюме</a>
+        <a href="cases.html" class="active">Кейсы</a>
+        <a href="education.html">Образование</a>
+        <a href="skills.html">Навыки</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="menu-btn" id="menuToggle" type="button">Меню</button>
+        <button class="theme-btn" id="themeToggle" type="button">Тёмная тема</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-section">
+      
+      <div class="breadcrumbs">
+        <a href="index.html">Главная</a>
+        <span>/</span>
+        <a href="cases.html">Кейсы</a>
+        <span>/</span>
+        <span>Кейс 2</span>
+      </div>
+
+      <article class="case-card">
+        <div class="case-header">
+          <div>
+            <span class="badge">Кейс 2 · Базы данных и RAG</span>
+            <h1 class="case-title" style="font-size: 1.45rem;">Гибридный RAG-поиск по документам в PostgreSQL 18 («Нейрон БСС»)</h1>
+          </div>
+          <div class="case-meta mono">PostgreSQL 18 · pgvector · ParadeDB</div>
+        </div>
+
+        <div class="case-grid">
+          <div class="case-block">
+            <div class="case-block-label">Ситуация</div>
+            <p>
+              При поиске по корпоративным регламентам и таблицам одного векторного или только текстового поиска недостаточно: теряются либо точные термины, либо смысл запроса.
+            </p>
+          </div>
+
+          <div class="case-block">
+            <div class="case-block-label">Задача</div>
+            <p>
+              Организовать хранение, дедупликацию и гибридный поиск по документам на базе единой СУБД PostgreSQL с проверкой прав доступа пользователя.
+            </p>
+          </div>
+
+          <div class="case-block full">
+            <div class="case-block-label">Действия</div>
+            <ul>
+              <li>Участвовал в проектировании таблиц PostgreSQL 18 для фрагментов документов и векторных эмбеддингов (Vector 1024) с дедупликацией файлов по хешу.</li>
+              <li>Настроил гибридный поиск: полнотекстовый ParadeDB (BM25) + векторный pgvector с фильтрацией по правам доступа к пространствам.</li>
+              <li>Интегрировал RAG-поиск и инструменты работы с файлами и Excel-таблицами в пайплайн ответа ассистента.</li>
+            </ul>
+          </div>
+
+          <div class="case-block full">
+            <div class="case-block-label">Результат</div>
+            <p>
+              Реализован единый поисковый контур в PostgreSQL 18 без внешних движков: система индексирует 4 формата документов (PDF, DOCX, XLSX, TXT), исключает дубликаты и цитирует источники.
+            </p>
+            <div class="tags">
+              <span class="tag">PostgreSQL 18</span>
+              <span class="tag">pgvector</span>
+              <span class="tag">ParadeDB (BM25)</span>
+              <span class="tag">SQL</span>
+              <span class="tag">RAG</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    
+      <div class="pager">
+        <a class="btn btn-secondary" href="case-1.html">← Кейс 1: Нейрон БСС</a>
+        <a class="btn btn-primary" href="case-3.html">Кейс 3: Умное расписание →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Загуляев Александр Андреевич · ЧГУ, 1ПИб-02-4оп-23
+    </div>
+  </footer>
+</body>
+</html>

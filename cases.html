@@ -42,152 +42,63 @@
       </div>
 
       <div class="cases-stack">
-        <article class="case-card">
-          <div class="case-header">
-            <div>
-              <span class="badge">Кейс 1 · ВКР (АО «Северсталь менеджмент»)</span>
-              <h3 class="case-title">Подсистема взаимодействия сотрудников с LLM-ассистентами и модель прав RBAC/ACL («Нейрон БСС»)</h3>
-            </div>
-            <div class="case-meta mono">Python · FastAPI · React 19 · PostgreSQL</div>
+        <article class="card">
+          <div class="badge-row" style="margin-bottom: 10px;">
+            <span class="badge">Кейс 1 · ВКР (АО «Северсталь менеджмент»)</span>
           </div>
-
-          <div class="case-grid">
-            <div class="case-block">
-              <div class="case-block-label">Ситуация</div>
-              <p>
-                Для АО «Северсталь менеджмент» создавалась корпоративная AI-платформа работы с документами. Сотрудникам требовался защищённый веб-интерфейс для работы с ассистентами без утечки закрытых данных.
-              </p>
+          <h3>Подсистема взаимодействия сотрудников с LLM-ассистентами и модель прав RBAC/ACL («Нейрон БСС»)</h3>
+          <p>
+            Защищённый корпоративный веб-клиент и серверная логика работы с AI-ассистентами: LDAP/JWT, два режима диалога,
+            8 уровней доступа (view → admin) для 7 типов сущностей.
+          </p>
+          <div class="case-summary-footer">
+            <div class="tags" style="margin-top: 0;">
+              <span class="tag">Python (FastAPI)</span>
+              <span class="tag">PostgreSQL 18</span>
+              <span class="tag">React 19</span>
+              <span class="tag">RBAC / ACL</span>
             </div>
-
-            <div class="case-block">
-              <div class="case-block-label">Задача</div>
-              <p>
-                Спроектировать и реализовать подсистему взаимодействия с LLM-ассистентами: корпоративный вход, диалоги с историей, пошаговый режим и разграничение прав доступа.
-              </p>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Действия</div>
-              <ul>
-                <li>Подготовил ТЗ и спецификацию 6 ключевых прецедентов (вход через LDAP + JWT, диалог в чате, обратная связь, история сессий, настройка ассистентов, управление правами).</li>
-                <li>Реализовал ролевую модель доступа (RBAC + ACL) с наследованием прав в иерархии пространств знаний.</li>
-                <li>Участвовал в разработке обычного и пошагового режимов диалога на FastAPI и веб-клиента на React 19 + Redux Toolkit (Markdown, KaTeX, Mermaid, прикрепление файлов).</li>
-              </ul>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Результат</div>
-              <p>
-                Практическая часть ВКР выполнена полностью: поддержано 8 уровней доступа (view → admin) для 7 типов сущностей, 2 режима работы ассистентов и 12 модулей состояния во фронтенде.
-              </p>
-              <div class="tags">
-                <span class="tag">Python (FastAPI)</span>
-                <span class="tag">SQLAlchemy</span>
-                <span class="tag">PostgreSQL 18</span>
-                <span class="tag">React 19</span>
-                <span class="tag">Redux Toolkit</span>
-                <span class="tag">LDAP / JWT</span>
-                <span class="tag">RBAC / ACL</span>
-              </div>
-            </div>
+            <a class="btn btn-primary" href="case-1.html">Открыть кейс →</a>
           </div>
         </article>
 
-        <article class="case-card">
-          <div class="case-header">
-            <div>
-              <span class="badge">Кейс 2 · Базы данных и RAG</span>
-              <h3 class="case-title">Гибридный RAG-поиск по документам в PostgreSQL 18 («Нейрон БСС»)</h3>
-            </div>
-            <div class="case-meta mono">PostgreSQL 18 · pgvector · ParadeDB</div>
+        <article class="card">
+          <div class="badge-row" style="margin-bottom: 10px;">
+            <span class="badge">Кейс 2 · Базы данных и RAG</span>
           </div>
-
-          <div class="case-grid">
-            <div class="case-block">
-              <div class="case-block-label">Ситуация</div>
-              <p>
-                При поиске по корпоративным регламентам и таблицам одного векторного или только текстового поиска недостаточно: теряются либо точные термины, либо смысл запроса.
-              </p>
+          <h3>Гибридный RAG-поиск по документам в PostgreSQL 18 («Нейрон БСС»)</h3>
+          <p>
+            Единый поисковый контур в PostgreSQL 18: комбинация полнотекстового поиска ParadeDB (BM25) и векторного pgvector
+            с дедупликацией файлов и проверкой прав доступа.
+          </p>
+          <div class="case-summary-footer">
+            <div class="tags" style="margin-top: 0;">
+              <span class="tag">PostgreSQL 18</span>
+              <span class="tag">pgvector</span>
+              <span class="tag">ParadeDB (BM25)</span>
+              <span class="tag">RAG</span>
             </div>
-
-            <div class="case-block">
-              <div class="case-block-label">Задача</div>
-              <p>
-                Организовать хранение, дедупликацию и гибридный поиск по документам на базе единой СУБД PostgreSQL с проверкой прав доступа пользователя.
-              </p>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Действия</div>
-              <ul>
-                <li>Участвовал в проектировании таблиц PostgreSQL 18 для фрагментов документов и векторных эмбеддингов (Vector 1024) с дедупликацией файлов по хешу.</li>
-                <li>Настроил гибридный поиск: полнотекстовый ParadeDB (BM25) + векторный pgvector с фильтрацией по правам доступа к пространствам.</li>
-                <li>Интегрировал RAG-поиск и инструменты работы с файлами и Excel-таблицами в пайплайн ответа ассистента.</li>
-              </ul>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Результат</div>
-              <p>
-                Реализован единый поисковый контур в PostgreSQL 18 без внешних движков: система индексирует 4 формата документов (PDF, DOCX, XLSX, TXT), исключает дубликаты и цитирует источники.
-              </p>
-              <div class="tags">
-                <span class="tag">PostgreSQL 18</span>
-                <span class="tag">pgvector</span>
-                <span class="tag">ParadeDB (BM25)</span>
-                <span class="tag">SQL</span>
-                <span class="tag">RAG</span>
-              </div>
-            </div>
+            <a class="btn btn-primary" href="case-2.html">Открыть кейс →</a>
           </div>
         </article>
 
-        <article class="case-card">
-          <div class="case-header">
-            <div>
-              <span class="badge">Кейс 3 · Android / UI-разработка</span>
-              <h3 class="case-title">UI-компоненты и документация мобильного приложения «Умное расписание ЧГУ»</h3>
-            </div>
-            <div class="case-meta mono">Kotlin · Jetpack Compose · Material 3</div>
+        <article class="card">
+          <div class="badge-row" style="margin-bottom: 10px;">
+            <span class="badge">Кейс 3 · Android / UI-разработка</span>
           </div>
-
-          <div class="case-grid">
-            <div class="case-block">
-              <div class="case-block-label">Ситуация</div>
-              <p>
-                Сайт расписания ЧГУ периодически недоступен, а в корпусах нестабильно работает мобильный интернет. Команда из 4 студентов разрабатывала Offline-First Android-приложение.
-              </p>
+          <h3>UI-компоненты и документация мобильного приложения «Умное расписание ЧГУ»</h3>
+          <p>
+            Нативный Offline-First интерфейс на Jetpack Compose (Material 3) для студентов и преподавателей ЧГУ
+            с поддержкой Android 8.0–16 (API 26–36) и комплектом документации.
+          </p>
+          <div class="case-summary-footer">
+            <div class="tags" style="margin-top: 0;">
+              <span class="tag">Kotlin</span>
+              <span class="tag">Jetpack Compose</span>
+              <span class="tag">Material 3</span>
+              <span class="tag">Android SDK</span>
             </div>
-
-            <div class="case-block">
-              <div class="case-block-label">Задача</div>
-              <p>
-                Разработать UI-компоненты в едином стиле ЧГУ на Jetpack Compose, обеспечить совместимость с Android 16 (API 36) и подготовить документацию.
-              </p>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Действия</div>
-              <ul>
-                <li>Разработал UI-компоненты на Jetpack Compose (Material 3) со светлой и тёмной темой, а также экран справки «О программе» (AboutAppDialog.kt).</li>
-                <li>Интегрировал адаптивную иконку приложения во все mipmap-разрешения и адаптировал фиксацию портретной ориентации под Android 16 (API 36).</li>
-                <li>Принял участие в тестировании релиза и подготовил техническую документацию проекта.</li>
-              </ul>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Результат</div>
-              <p>
-                Выпущена версия 1.0.1 приложения с поддержкой Android 8.0–16 (API 26–36), офлайн-расписанием (7 сущностей Room) и полным комплектом документации.
-              </p>
-              <div class="tags">
-                <span class="tag">Kotlin</span>
-                <span class="tag">Jetpack Compose</span>
-                <span class="tag">Material 3</span>
-                <span class="tag">Android SDK (API 26–36)</span>
-                <span class="tag">Git</span>
-              </div>
-            </div>
+            <a class="btn btn-primary" href="case-3.html">Открыть кейс →</a>
           </div>
         </article>
       </div>

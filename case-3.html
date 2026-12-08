@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кейс 3 — Умное расписание ЧГУ (Android / Jetpack Compose) — Загуляев Александр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span>Загуляев Александр</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">О себе</a>
+        <a href="resume.html">Резюме</a>
+        <a href="cases.html" class="active">Кейсы</a>
+        <a href="education.html">Образование</a>
+        <a href="skills.html">Навыки</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="menu-btn" id="menuToggle" type="button">Меню</button>
+        <button class="theme-btn" id="themeToggle" type="button">Тёмная тема</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-section">
+      
+      <div class="breadcrumbs">
+        <a href="index.html">Главная</a>
+        <span>/</span>
+        <a href="cases.html">Кейсы</a>
+        <span>/</span>
+        <span>Кейс 3</span>
+      </div>
+
+      <article class="case-card">
+        <div class="case-header">
+          <div>
+            <span class="badge">Кейс 3 · Android / UI-разработка</span>
+            <h1 class="case-title" style="font-size: 1.45rem;">UI-компоненты и документация мобильного приложения «Умное расписание ЧГУ»</h1>
+          </div>
+          <div class="case-meta mono">Kotlin · Jetpack Compose · Material 3</div>
+        </div>
+
+        <div class="case-grid">
+          <div class="case-block">
+            <div class="case-block-label">Ситуация</div>
+            <p>
+              Сайт расписания ЧГУ периодически недоступен, а в корпусах нестабильно работает мобильный интернет. Команда из 4 студентов разрабатывала Offline-First Android-приложение.
+            </p>
+          </div>
+
+          <div class="case-block">
+            <div class="case-block-label">Задача</div>
+            <p>
+              Разработать UI-компоненты в едином стиле ЧГУ на Jetpack Compose, обеспечить совместимость с Android 16 (API 36) и подготовить документацию.
+            </p>
+          </div>
+
+          <div class="case-block full">
+            <div class="case-block-label">Действия</div>
+            <ul>
+              <li>Разработал UI-компоненты на Jetpack Compose (Material 3) со светлой и тёмной темой, а также экран справки «О программе» (AboutAppDialog.kt).</li>
+              <li>Интегрировал адаптивную иконку приложения во все mipmap-разрешения и адаптировал фиксацию портретной ориентации под Android 16 (API 36).</li>
+              <li>Принял участие в тестировании релиза и подготовил техническую документацию проекта.</li>
+            </ul>
+          </div>
+
+          <div class="case-block full">
+            <div class="case-block-label">Результат</div>
+            <p>
+              Выпущена версия 1.0.1 приложения с поддержкой Android 8.0–16 (API 26–36), офлайн-расписанием (7 сущностей Room) и полным комплектом документации.
+            </p>
+            <div class="tags">
+              <span class="tag">Kotlin</span>
+              <span class="tag">Jetpack Compose</span>
+              <span class="tag">Material 3</span>
+              <span class="tag">Android SDK (API 26–36)</span>
+              <span class="tag">Git</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    
+      <div class="pager">
+        <a class="btn btn-secondary" href="case-2.html">← Кейс 2: RAG-поиск</a>
+        <a class="btn btn-primary" href="cases.html">Все кейсы →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Загуляев Александр Андреевич · ЧГУ, 1ПИб-02-4оп-23
+    </div>
+  </footer>
+</body>
+</html>
