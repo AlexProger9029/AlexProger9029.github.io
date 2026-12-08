@@ -3,542 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Загуляев Александр — Портфолио</title>
+  <title>Главная / О себе — Загуляев Александр</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #0b0f17;
-      --bg-elev: #121826;
-      --bg-card: #161e2e;
-      --border: #243047;
-      --text: #e6edf7;
-      --text-muted: #9aa7bd;
-      --accent: #3b82f6;
-      --accent-soft: rgba(59, 130, 246, 0.14);
-      --accent-2: #10b981;
-      --accent-2-soft: rgba(16, 185, 129, 0.14);
-      --shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
-    }
-
-    [data-theme="light"] {
-      --bg: #f6f8fc;
-      --bg-elev: #ffffff;
-      --bg-card: #ffffff;
-      --border: #dce3ef;
-      --text: #111827;
-      --text-muted: #4b5563;
-      --accent: #2563eb;
-      --accent-soft: rgba(37, 99, 235, 0.10);
-      --accent-2: #059669;
-      --accent-2-soft: rgba(5, 150, 105, 0.10);
-      --shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .mono {
-      font-family: 'JetBrains Mono', monospace;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .container {
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: color-mix(in srgb, var(--bg) 88%, transparent);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 62px;
-      gap: 16px;
-    }
-
-    .brand {
-      font-weight: 700;
-      font-size: 0.98rem;
-      color: var(--text);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      white-space: nowrap;
-    }
-
-    .brand-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--accent-2);
-      box-shadow: 0 0 0 4px var(--accent-2-soft);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    .nav-links a {
-      color: var(--text-muted);
-      font-size: 0.88rem;
-      font-weight: 500;
-    }
-
-    .nav-links a:hover {
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    .theme-btn {
-      background: var(--bg-card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 6px 12px;
-      font-size: 0.84rem;
-      font-weight: 500;
-      cursor: pointer;
-    }
-
-    .theme-btn:hover {
-      border-color: var(--accent);
-    }
-
-    .hero {
-      padding: 56px 0 42px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.65fr 1fr;
-      gap: 28px;
-      align-items: start;
-    }
-
-    .badge-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 4px 11px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-
-    .badge.green {
-      background: var(--accent-2-soft);
-      color: var(--accent-2);
-    }
-
-    h1 {
-      font-size: clamp(1.85rem, 3.4vw, 2.55rem);
-      font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-      margin-bottom: 12px;
-    }
-
-    .hero-subtitle {
-      font-size: 1.02rem;
-      color: var(--text-muted);
-      margin-bottom: 22px;
-      max-width: 620px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      padding: 9px 17px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.9rem;
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      text-decoration: none;
-      opacity: 0.94;
-    }
-
-    .btn-secondary {
-      background: var(--bg-card);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    .btn-secondary:hover {
-      text-decoration: none;
-      border-color: var(--accent);
-    }
-
-    .profile-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      box-shadow: var(--shadow);
-    }
-
-    .profile-card h3 {
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--text-muted);
-      margin-bottom: 12px;
-    }
-
-    .kv-list {
-      display: grid;
-      gap: 9px;
-      font-size: 0.9rem;
-    }
-
-    .kv-item {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 8px;
-      border-bottom: 1px dashed var(--border);
-    }
-
-    .kv-item:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .kv-label {
-      color: var(--text-muted);
-    }
-
-    .kv-val {
-      font-weight: 600;
-      text-align: right;
-    }
-
-    section {
-      padding: 44px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    section:last-of-type {
-      border-bottom: none;
-    }
-
-    .section-head {
-      margin-bottom: 22px;
-    }
-
-    .section-kicker {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 4px;
-    }
-
-    h2 {
-      font-size: 1.55rem;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      box-shadow: var(--shadow);
-    }
-
-    .card h3 {
-      font-size: 1.04rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .card p, .card li {
-      color: var(--text-muted);
-      font-size: 0.92rem;
-    }
-
-    .card ul {
-      padding-left: 18px;
-      display: grid;
-      gap: 5px;
-    }
-
-    .cases-stack {
-      display: grid;
-      gap: 20px;
-    }
-
-    .case-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
-      box-shadow: var(--shadow);
-    }
-
-    .case-header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 14px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .case-title {
-      font-size: 1.15rem;
-      font-weight: 700;
-      margin-top: 6px;
-    }
-
-    .case-meta {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-    }
-
-    .case-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-
-    .case-block {
-      background: var(--bg-elev);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px;
-    }
-
-    .case-block.full {
-      grid-column: 1 / -1;
-    }
-
-    .case-block-label {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.76rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--accent);
-      margin-bottom: 5px;
-    }
-
-    .case-block p, .case-block li {
-      font-size: 0.91rem;
-      color: var(--text);
-    }
-
-    .case-block ul {
-      padding-left: 18px;
-      display: grid;
-      gap: 4px;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-top: 10px;
-    }
-
-    .tag {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.76rem;
-      padding: 3px 9px;
-      border-radius: 6px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      color: var(--text);
-    }
-
-    .timeline {
-      display: grid;
-      gap: 14px;
-    }
-
-    .timeline-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      border-radius: 12px;
-      padding: 16px 18px;
-    }
-
-    .timeline-period {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 3px;
-    }
-
-    .timeline-item h3 {
-      font-size: 1.02rem;
-      margin-bottom: 4px;
-    }
-
-    .timeline-item p {
-      font-size: 0.91rem;
-      color: var(--text-muted);
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
-      gap: 14px;
-    }
-
-    .contact-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-    }
-
-    .contact-label {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 4px;
-    }
-
-    .contact-val {
-      font-weight: 600;
-      font-size: 0.89rem;
-      overflow-wrap: break-word;
-    }
-
-    footer {
-      padding: 24px 0 34px;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.84rem;
-      border-top: 1px solid var(--border);
-    }
-
-    @media (max-width: 820px) {
-      .hero-grid, .grid-2, .grid-3, .case-grid {
-        grid-template-columns: 1fr;
-      }
-      .nav-links {
-        display: none;
-      }
-    }
-
-    @media print {
-      header, .theme-btn, .hero-actions {
-        display: none;
-      }
-      body {
-        background: #ffffff;
-        color: #111827;
-      }
-      .card, .case-card, .profile-card, .timeline-item, .contact-item {
-        box-shadow: none;
-        break-inside: avoid;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="theme.js"></script>
 </head>
-<body data-theme="dark">
+<body>
   <header>
     <div class="container nav">
-      <div class="brand">
+      <a class="brand" href="index.html">
         <span class="brand-dot"></span>
         <span>Загуляев Александр</span>
-      </div>
-      <nav class="nav-links">
-        <a href="#about">О себе</a>
-        <a href="#resume">Резюме</a>
-        <a href="#cases">Кейсы</a>
-        <a href="#education">Образование</a>
-        <a href="#skills">Навыки</a>
-        <a href="#reviews">Отзывы</a>
-        <a href="#contacts">Контакты</a>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">О себе</a>
+        <a href="resume.html">Резюме</a>
+        <a href="cases.html">Кейсы</a>
+        <a href="education.html">Образование</a>
+        <a href="skills.html">Навыки</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html">Контакты</a>
       </nav>
-      <button class="theme-btn" id="themeToggle" type="button">Светлая тема</button>
+      <div class="nav-actions">
+        <button class="menu-btn" id="menuToggle" type="button">Меню</button>
+        <button class="theme-btn" id="themeToggle" type="button">Тёмная тема</button>
+      </div>
     </div>
   </header>
 
   <main class="container">
-    <!-- 1. Главная / О себе -->
-    <section class="hero" id="about">
+    <section class="page-section">
+      
       <div class="hero-grid">
         <div>
           <div class="badge-row">
@@ -552,9 +49,9 @@
             а также создании интерфейсов на <strong>React</strong> и <strong>Kotlin / Jetpack Compose</strong>.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#cases">Кейсы</a>
+            <a class="btn btn-primary" href="cases.html">Смотреть кейсы</a>
             <a class="btn btn-secondary" href="https://github.com/AlexProger9029" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn btn-secondary" href="#contacts">Контакты</a>
+            <a class="btn btn-secondary" href="contacts.html">Контакты</a>
           </div>
         </div>
 
@@ -580,311 +77,43 @@
           </div>
         </aside>
       </div>
-    </section>
 
-    <!-- 2. Резюме / Карьера -->
-    <section id="resume">
-      <div class="section-head">
-        <div class="section-kicker">02 · Резюме / Карьера</div>
-        <h2>Образование и практический опыт</h2>
-      </div>
-
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-period">2025 – 2026 · ВКР для АО «Северсталь менеджмент»</div>
-          <h3>Разработчик подсистемы взаимодействия с LLM-ассистентами («Нейрон БСС»)</h3>
-          <p>
-            Разработка подсистемы диалога сотрудников с корпоративными AI-ассистентами, ролевой модели доступа (RBAC/ACL),
-            аутентификации LDAP/JWT и гибридного поиска по документам на базе PostgreSQL 18.
-          </p>
+      <div style="margin-top: 44px;">
+        <div class="section-head">
+          <div class="section-kicker">Разделы портфолио</div>
+          <h2>Навигация по сайту</h2>
         </div>
-
-        <div class="timeline-item">
-          <div class="timeline-period">2026 · Командный проект ЧГУ (v1.0.1)</div>
-          <h3>UI-разработчик (Jetpack Compose) и технический писатель — «Умное расписание ЧГУ»</h3>
-          <p>
-            Разработка UI-компонентов Material 3, экрана справки, адаптивных иконок, адаптация под Android 16 (API 36),
-            участие в тестировании и подготовка технической документации.
-          </p>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-period">Производственная практика · «Северсталь»</div>
-          <h3>Практикант-разработчик</h3>
-          <p>
-            Работа в команде разработки над производственными задачами в соответствии с корпоративными стандартами.
-          </p>
+        <div class="grid-3">
+          <a class="card card-link" href="resume.html">
+            <h3>Резюме / Карьера →</h3>
+            <p>Опыт работы над ВКР для АО «Северсталь менеджмент», командного Android-проекта и производственной практики.</p>
+          </a>
+          <a class="card card-link" href="cases.html">
+            <h3>Кейсы →</h3>
+            <p>3 подробных проекта по схеме «Ситуация → Задача → Действия → Результат».</p>
+          </a>
+          <a class="card card-link" href="education.html">
+            <h3>Образование →</h3>
+            <p>Обучение в ЧГУ (09.03.04 «Программная инженерия») и диагностика компетенций.</p>
+          </a>
+          <a class="card card-link" href="skills.html">
+            <h3>Навыки →</h3>
+            <p>Backend, базы данных (PostgreSQL), frontend/mobile стек и инженерные инструменты.</p>
+          </a>
+          <a class="card card-link" href="reviews.html">
+            <h3>Отзывы →</h3>
+            <p>Информация о научном руководстве ВКР и производственной практике.</p>
+          </a>
+          <a class="card card-link" href="contacts.html">
+            <h3>Контакты →</h3>
+            <p>Email, телефон, GitHub и предпочитаемый формат работы.</p>
+          </a>
         </div>
       </div>
-    </section>
-
-    <!-- 3. Кейсы -->
-    <section id="cases">
-      <div class="section-head">
-        <div class="section-kicker">03 · Кейсы</div>
-        <h2>Реализованные проекты и задачи</h2>
-      </div>
-
-      <div class="cases-stack">
-        <!-- Кейс 1 -->
-        <article class="case-card">
-          <div class="case-header">
-            <div>
-              <span class="badge">Кейс 1 · ВКР (АО «Северсталь менеджмент»)</span>
-              <h3 class="case-title">Подсистема взаимодействия сотрудников с LLM-ассистентами и модель прав RBAC/ACL («Нейрон БСС»)</h3>
-            </div>
-            <div class="case-meta mono">Python · FastAPI · React 19 · PostgreSQL</div>
-          </div>
-
-          <div class="case-grid">
-            <div class="case-block">
-              <div class="case-block-label">Ситуация</div>
-              <p>
-                Для АО «Северсталь менеджмент» создавалась корпоративная AI-платформа работы с документами. Сотрудникам требовался защищённый веб-интерфейс для работы с ассистентами без утечки закрытых данных.
-              </p>
-            </div>
-
-            <div class="case-block">
-              <div class="case-block-label">Задача</div>
-              <p>
-                Спроектировать и реализовать подсистему взаимодействия с LLM-ассистентами: корпоративный вход, диалоги с историей, пошаговый режим и разграничение прав доступа.
-              </p>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Действия</div>
-              <ul>
-                <li>Подготовил ТЗ и спецификацию 6 ключевых прецедентов (вход через LDAP + JWT, диалог в чате, обратная связь, история сессий, настройка ассистентов, управление правами).</li>
-                <li>Реализовал ролевую модель доступа (RBAC + ACL) с наследованием прав в иерархии пространств знаний.</li>
-                <li>Участвовал в разработке обычного и пошагового режимов диалога на FastAPI и веб-клиента на React 19 + Redux Toolkit (Markdown, KaTeX, Mermaid, прикрепление файлов).</li>
-              </ul>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Результат</div>
-              <p>
-                Практическая часть ВКР выполнена полностью: поддержано 8 уровней доступа (view → admin) для 7 типов сущностей, 2 режима работы ассистентов и 12 модулей состояния во фронтенде.
-              </p>
-              <div class="tags">
-                <span class="tag">Python (FastAPI)</span>
-                <span class="tag">SQLAlchemy</span>
-                <span class="tag">PostgreSQL 18</span>
-                <span class="tag">React 19</span>
-                <span class="tag">Redux Toolkit</span>
-                <span class="tag">LDAP / JWT</span>
-                <span class="tag">RBAC / ACL</span>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Кейс 2 -->
-        <article class="case-card">
-          <div class="case-header">
-            <div>
-              <span class="badge">Кейс 2 · Базы данных и RAG</span>
-              <h3 class="case-title">Гибридный RAG-поиск по документам в PostgreSQL 18 («Нейрон БСС»)</h3>
-            </div>
-            <div class="case-meta mono">PostgreSQL 18 · pgvector · ParadeDB</div>
-          </div>
-
-          <div class="case-grid">
-            <div class="case-block">
-              <div class="case-block-label">Ситуация</div>
-              <p>
-                При поиске по корпоративным регламентам и таблицам одного векторного или только текстового поиска недостаточно: теряются либо точные термины, либо смысл запроса.
-              </p>
-            </div>
-
-            <div class="case-block">
-              <div class="case-block-label">Задача</div>
-              <p>
-                Организовать хранение, дедупликацию и гибридный поиск по документам на базе единой СУБД PostgreSQL с проверкой прав доступа пользователя.
-              </p>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Действия</div>
-              <ul>
-                <li>Участвовал в проектировании таблиц PostgreSQL 18 для фрагментов документов и векторных эмбеддингов (Vector 1024) с дедупликацией файлов по хешу.</li>
-                <li>Настроил гибридный поиск: полнотекстовый ParadeDB (BM25) + векторный pgvector с фильтрацией по правам доступа к пространствам.</li>
-                <li>Интегрировал RAG-поиск и инструменты работы с файлами и Excel-таблицами в пайплайн ответа ассистента.</li>
-              </ul>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Результат</div>
-              <p>
-                Реализован единый поисковый контур в PostgreSQL 18 без внешних движков: система индексирует 4 формата документов (PDF, DOCX, XLSX, TXT), исключает дубликаты и цитирует источники.
-              </p>
-              <div class="tags">
-                <span class="tag">PostgreSQL 18</span>
-                <span class="tag">pgvector</span>
-                <span class="tag">ParadeDB (BM25)</span>
-                <span class="tag">SQL</span>
-                <span class="tag">RAG</span>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Кейс 3 -->
-        <article class="case-card">
-          <div class="case-header">
-            <div>
-              <span class="badge">Кейс 3 · Android / UI-разработка</span>
-              <h3 class="case-title">UI-компоненты и документация мобильного приложения «Умное расписание ЧГУ»</h3>
-            </div>
-            <div class="case-meta mono">Kotlin · Jetpack Compose · Material 3</div>
-          </div>
-
-          <div class="case-grid">
-            <div class="case-block">
-              <div class="case-block-label">Ситуация</div>
-              <p>
-                Сайт расписания ЧГУ периодически недоступен, а в корпусах нестабильно работает мобильный интернет. Команда из 4 студентов разрабатывала Offline-First Android-приложение.
-              </p>
-            </div>
-
-            <div class="case-block">
-              <div class="case-block-label">Задача</div>
-              <p>
-                Разработать UI-компоненты в едином стиле ЧГУ на Jetpack Compose, обеспечить совместимость с Android 16 (API 36) и подготовить документацию.
-              </p>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Действия</div>
-              <ul>
-                <li>Разработал UI-компоненты на Jetpack Compose (Material 3) со светлой и тёмной темой, а также экран справки «О программе» (AboutAppDialog.kt).</li>
-                <li>Интегрировал адаптивную иконку приложения во все mipmap-разрешения и адаптировал фиксацию портретной ориентации под Android 16 (API 36).</li>
-                <li>Принял участие в тестировании релиза и подготовил техническую документацию проекта.</li>
-              </ul>
-            </div>
-
-            <div class="case-block full">
-              <div class="case-block-label">Результат</div>
-              <p>
-                Выпущена версия 1.0.1 приложения с поддержкой Android 8.0–16 (API 26–36), офлайн-расписанием (7 сущностей Room) и полным комплектом документации.
-              </p>
-              <div class="tags">
-                <span class="tag">Kotlin</span>
-                <span class="tag">Jetpack Compose</span>
-                <span class="tag">Material 3</span>
-                <span class="tag">Android SDK (API 26–36)</span>
-                <span class="tag">Git</span>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 4. Образование и сертификаты -->
-    <section id="education">
-      <div class="section-head">
-        <div class="section-kicker">04 · Образование и сертификаты</div>
-        <h2>Обучение и диагностика компетенций</h2>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <h3>Череповецкий государственный университет (ЧГУ)</h3>
-          <p><strong>Направление:</strong> 09.03.04 «Программная инженерия» (бакалавриат, 2023–2027)</p>
-          <p style="margin-top: 6px;">4 курс, группа <span class="mono">1ПИб-02-4оп-23</span>.</p>
-        </div>
-
-        <div class="card">
-          <h3>Диагностика компетенций</h3>
-          <p>
-            Пройдена базовая диагностика универсальных компетенций на платформе <strong>«Россия — страна возможностей»</strong> (Центр компетенций ЧГУ).
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Навыки -->
-    <section id="skills">
-      <div class="section-head">
-        <div class="section-kicker">05 · Навыки</div>
-        <h2>Ключевые компетенции</h2>
-      </div>
-
-      <div class="grid-3">
-        <div class="card">
-          <h3>Backend и БД</h3>
-          <ul>
-            <li>Java, C# (.NET), Python (FastAPI, SQLAlchemy, Alembic)</li>
-            <li>PostgreSQL (SQL, проектирование, оптимизация, pgvector, ParadeDB)</li>
-            <li>REST API, LDAP / JWT, RBAC / ACL</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <h3>Frontend и Mobile</h3>
-          <ul>
-            <li>Kotlin, Jetpack Compose, Material 3, Android SDK</li>
-            <li>React 19, Redux Toolkit, Socket.IO</li>
-            <li>SQLite / Room, MVVM</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <h3>Инженерия и Soft Skills</h3>
-          <ul>
-            <li>Git / GitHub, проектирование ТЗ и UML</li>
-            <li>Техническая документация, тестирование</li>
-            <li>Быстрая обучаемость и командная работа</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Отзывы и рекомендации -->
-    <section id="reviews">
-      <div class="section-head">
-        <div class="section-kicker">06 · Отзывы и рекомендации</div>
-        <h2>Сопровождение проектов</h2>
-      </div>
-
-      <div class="card">
-        <p>
-          ВКР по заказу АО «Северсталь менеджмент» выполняется под руководством к.т.н., доцента О. Г. Ганичевой.
-          Отзыв руководителя и материалы практики в «Северсталь» предоставляются по запросу.
-        </p>
-      </div>
-    </section>
-
-    <!-- 7. Контакты -->
-    <section id="contacts">
-      <div class="section-head">
-        <div class="section-kicker">07 · Контакты</div>
-        <h2>Связь со мной</h2>
-      </div>
-
-      <div class="contact-grid">
-        <div class="contact-item">
-          <div class="contact-label">Email</div>
-          <div class="contact-val">
-            <a href="mailto:aazaguliaev@chsu.ru">aazaguliaev@chsu.ru</a>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-label">Телефон</div>
-          <div class="contact-val">
-            <a href="tel:+79052974688">+79052974688</a>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-label">GitHub</div>
-          <div class="contact-val">
-            <a href="https://github.com/AlexProger9029" target="_blank" rel="noopener">github.com/AlexProger9029</a>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-label">Город</div>
-          <div class="contact-val">Череповец, Россия</div>
-        </div>
+    
+      <div class="pager">
+        <span></span>
+        <a class="btn btn-primary" href="resume.html">Резюме →</a>
       </div>
     </section>
   </main>
@@ -894,15 +123,5 @@
       © 2026 Загуляев Александр Андреевич · ЧГУ, 1ПИб-02-4оп-23
     </div>
   </footer>
-
-  <script>
-    const btn = document.getElementById('themeToggle');
-    const body = document.body;
-    btn.addEventListener('click', () => {
-      const next = body.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      body.setAttribute('data-theme', next);
-      btn.textContent = next === 'dark' ? 'Светлая тема' : 'Тёмная тема';
-    });
-  </script>
 </body>
 </html>

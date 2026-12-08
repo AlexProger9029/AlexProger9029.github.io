@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Навыки — Загуляев Александр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span>Загуляев Александр</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">О себе</a>
+        <a href="resume.html">Резюме</a>
+        <a href="cases.html">Кейсы</a>
+        <a href="education.html">Образование</a>
+        <a href="skills.html" class="active">Навыки</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="menu-btn" id="menuToggle" type="button">Меню</button>
+        <button class="theme-btn" id="themeToggle" type="button">Тёмная тема</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-section">
+      
+      <div class="section-head">
+        <div class="section-kicker">05 · Навыки</div>
+        <h2>Ключевые компетенции</h2>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Backend и БД</h3>
+          <ul>
+            <li>Java, C# (.NET), Python (FastAPI, SQLAlchemy, Alembic)</li>
+            <li>PostgreSQL (SQL, проектирование, оптимизация, pgvector, ParadeDB)</li>
+            <li>REST API, LDAP / JWT, RBAC / ACL</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Frontend и Mobile</h3>
+          <ul>
+            <li>Kotlin, Jetpack Compose, Material 3, Android SDK</li>
+            <li>React 19, Redux Toolkit, Socket.IO</li>
+            <li>SQLite / Room, MVVM</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Инженерия и Soft Skills</h3>
+          <ul>
+            <li>Git / GitHub, проектирование ТЗ и UML</li>
+            <li>Техническая документация, тестирование</li>
+            <li>Быстрая обучаемость и командная работа</li>
+          </ul>
+        </div>
+      </div>
+    
+      <div class="pager">
+        <a class="btn btn-secondary" href="education.html">← Образование</a>
+        <a class="btn btn-primary" href="reviews.html">Отзывы →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Загуляев Александр Андреевич · ЧГУ, 1ПИб-02-4оп-23
+    </div>
+  </footer>
+</body>
+</html>
